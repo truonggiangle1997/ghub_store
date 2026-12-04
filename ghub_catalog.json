@@ -80,29 +80,29 @@
       "platforms": {
         "android": {
           "package_name": "org.daiphap.cultivation_tools",
-          "version": "1.0.15",
-          "version_code": 43,
+          "version": "1.0.16",
+          "version_code": 44,
           "download_url": "https://drive.usercontent.google.com/download?id=1HktrfU3kywwDIsRIKnsN3RG7afV8EA5_&export=download&confirm=t",
           "file_size": "36.5 MB",
-          "changelog": "• Ký bản phát hành Android bằng Release Keystore chính thức\n• Bổ sung các bài chia sẻ mới & nâng cấp bộ đọc tài liệu",
+          "changelog": "• Sửa lỗi mở đọc web bị màn hình trắng trên Android\n• Tối ưu hiển thị thanh công cụ chọn văn bản và WebView phát video",
           "abi_variants": {
             "arm64-v8a": {
               "download_url": "https://drive.usercontent.google.com/download?id=1HktrfU3kywwDIsRIKnsN3RG7afV8EA5_&export=download&confirm=t",
               "file_size": "36.5 MB",
-              "sha256": "4c918b4a814323b2be9914efdff04362f3bd38f010c4546d90de9c504ea8a77b"
+              "sha256": "b3c922bfb92a06ea0810fe1288633f550a275488dc34bd3b46b5c1645fa3090e"
             },
             "armeabi-v7a": {
               "download_url": "https://drive.usercontent.google.com/download?id=1R7S4pp-gG_4gtOFUWwaNx5TCqS8vkz3W&export=download&confirm=t",
-              "file_size": "32.6 MB",
-              "sha256": "11a269ed143ea0459a09383e7f8ee0b264c4c9e9f0449b58028c6afd03ce4558"
+              "file_size": "32.7 MB",
+              "sha256": "6c09b943dfd45db76e4243d76be66e8b28b694529d13b392562e77541aac7976"
             },
             "x86_64": {
               "download_url": "https://drive.usercontent.google.com/download?id=1a-DzmNRxu31qrpySxVDsoltyCdStC9zy&export=download&confirm=t",
               "file_size": "38.1 MB",
-              "sha256": "5dace157c3fd59f673b41b48c39175314e27a8816f068fb565974292da204bd7"
+              "sha256": "34a29edbda157ea3ab3aec83ba99c71e4f43875d4edd9be91bc7632f35017692"
             }
           },
-          "sha256": "4c918b4a814323b2be9914efdff04362f3bd38f010c4546d90de9c504ea8a77b"
+          "sha256": "b3c922bfb92a06ea0810fe1288633f550a275488dc34bd3b46b5c1645fa3090e"
         }
       }
     },
