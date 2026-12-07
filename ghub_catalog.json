@@ -85,8 +85,8 @@
       "platforms": {
         "android": {
           "package_name": "org.daiphap.cultivation_tools",
-          "version": "1.0.16",
-          "version_code": 44,
+          "version": "1.0.17",
+          "version_code": 45,
           "download_url": "https://drive.usercontent.google.com/download?id=1HktrfU3kywwDIsRIKnsN3RG7afV8EA5_&export=download&confirm=t",
           "file_size": "36.5 MB",
           "changelog": "• Sửa lỗi mở đọc web bị màn hình trắng trên Android\n• Tối ưu hiển thị thanh công cụ chọn văn bản và WebView phát video",
@@ -94,20 +94,20 @@
             "arm64-v8a": {
               "download_url": "https://drive.usercontent.google.com/download?id=1HktrfU3kywwDIsRIKnsN3RG7afV8EA5_&export=download&confirm=t",
               "file_size": "36.5 MB",
-              "sha256": "b3c922bfb92a06ea0810fe1288633f550a275488dc34bd3b46b5c1645fa3090e"
+              "sha256": "2510bbf9c73b377bcaaa6ebe021dbe7991035db48d6a60f952b9b695ddb6a706"
             },
             "armeabi-v7a": {
               "download_url": "https://drive.usercontent.google.com/download?id=1R7S4pp-gG_4gtOFUWwaNx5TCqS8vkz3W&export=download&confirm=t",
               "file_size": "32.7 MB",
-              "sha256": "6c09b943dfd45db76e4243d76be66e8b28b694529d13b392562e77541aac7976"
+              "sha256": "0a51bf8be06c6f4b102806bb95072d5016ba5b32a83916f9ccfb7d121160635c"
             },
             "x86_64": {
               "download_url": "https://drive.usercontent.google.com/download?id=1a-DzmNRxu31qrpySxVDsoltyCdStC9zy&export=download&confirm=t",
               "file_size": "38.1 MB",
-              "sha256": "34a29edbda157ea3ab3aec83ba99c71e4f43875d4edd9be91bc7632f35017692"
+              "sha256": "8df1c095866abe910a1b2f71652df6591dd34d2d16c965d62d3ba99891169ebb"
             }
           },
-          "sha256": "b3c922bfb92a06ea0810fe1288633f550a275488dc34bd3b46b5c1645fa3090e"
+          "sha256": "2510bbf9c73b377bcaaa6ebe021dbe7991035db48d6a60f952b9b695ddb6a706"
         }
       }
     },
