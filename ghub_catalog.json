@@ -34,35 +34,40 @@
       "platforms": {
         "android": {
           "package_name": "com.tianyin.tianyin",
-          "version": "1.0.10",
-          "version_code": 38,
+          "version": "1.0.11",
+          "version_code": 39,
           "download_url": "https://drive.usercontent.google.com/download?id=11T4vEQz5LHfnZZPTWCQHPJkqcvAcj5-J&export=download&confirm=t",
           "file_size": "23.9 MB",
           "changelog": "• Tối ưu hiệu năng âm thanh nền\n• Cập nhật danh sách bài hát mới",
           "abi_variants": {
             "arm64-v8a": {
               "download_url": "https://drive.usercontent.google.com/download?id=11T4vEQz5LHfnZZPTWCQHPJkqcvAcj5-J&export=download&confirm=t",
-              "file_size": "23.9 MB"
+              "file_size": "23.9 MB",
+              "sha256": "08a878e386daf5f7a6017a0a268ca89575bc8b60ed45a5654b40066919ea6c23"
             },
             "armeabi-v7a": {
               "download_url": "https://drive.usercontent.google.com/download?id=1ZFykTL889OdURMmtSF40e_F7uZRCOh3m&export=download&confirm=t",
-              "file_size": "22.4 MB"
+              "file_size": "22.4 MB",
+              "sha256": "104adb20fff8efc818f29ff967b34c3ca65b68c559783977c19e48b84f61ef25"
             },
             "x86_64": {
               "download_url": "https://drive.usercontent.google.com/download?id=1VTmQg618RM1rSdWPJLctUg0EDRsZuPLn&export=download&confirm=t",
-              "file_size": "25.2 MB"
+              "file_size": "25.2 MB",
+              "sha256": "959a0e69bdb90ce583314937b1ef5d5aa61a3b300ba16a1ebcb624d580fa9eac"
             }
-          }
+          },
+          "sha256": "08a878e386daf5f7a6017a0a268ca89575bc8b60ed45a5654b40066919ea6c23"
         },
         "windows": {
           "app_id": "am_nhac_dai_phap",
           "exe_name": "tianyin.exe",
-          "version": "1.0.10",
-          "version_code": 38,
+          "version": "1.0.11",
+          "version_code": 39,
           "download_url": "https://drive.usercontent.google.com/download?id=1J_RZeBaayfbsv6C8I_md6dOkOuypwaiL&export=download&confirm=t",
           "installer_type": "exe",
           "file_size": "17.4 MB",
-          "changelog": "• Tối ưu hiệu năng âm thanh nền\n• Cập nhật danh sách bài hát mới"
+          "changelog": "• Tối ưu hiệu năng âm thanh nền\n• Cập nhật danh sách bài hát mới",
+          "sha256": "8aafe0c7cafe901bfa38410878592c1006a05e9f2ba41d79d8dba321b4838a82"
         },
         "ios": {
           "version": "1.0.0-beta.4",
