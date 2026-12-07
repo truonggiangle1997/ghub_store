@@ -122,13 +122,13 @@
         "windows": {
           "app_id": "presentation_tools",
           "exe_name": "presentation-tools.exe",
-          "version": "1.0.9",
-          "version_code": 25,
+          "version": "1.0.10",
+          "version_code": 26,
           "download_url": "https://drive.usercontent.google.com/download?id=1jjW_2652KftISbjvxNYYYGBTrlNvhOg6&export=download&confirm=t",
           "installer_type": "exe",
           "file_size": "5.5 MB",
           "changelog": "• Tối ưu toàn diện cơ chế RAM & tải trước (prewarm): đóng tab cũ để giải phóng RAM thật và tự động luân chuyển cửa sổ tab ấm\n• Giữ ổn định ngân sách RAM & khóa chất lượng 1080p từ đầu đến cuối cho Shen Yun Creations\n• Sửa hiển thị trạng thái nạp, mở trình cắt video chính xác và tăng độ ổn định khi đổi chất lượng",
-          "sha256": "33193a4f385066e71af10712d46a95f508970ed86ca2b6b361037a42aa6f9f88"
+          "sha256": "bbb866acbd0b89b00ad9c23a3fca94bbffc10af655009f87405a21233f4ac280"
         }
       }
     }
