@@ -85,29 +85,29 @@
       "platforms": {
         "android": {
           "package_name": "org.daiphap.cultivation_tools",
-          "version": "1.0.19",
-          "version_code": 47,
+          "version": "1.0.20",
+          "version_code": 48,
           "download_url": "https://drive.usercontent.google.com/download?id=1HktrfU3kywwDIsRIKnsN3RG7afV8EA5_&export=download&confirm=t",
           "file_size": "36.6 MB",
-          "changelog": "• Sửa lỗi mở đọc web bị màn hình trắng trên Android\n• Tối ưu hiển thị thanh công cụ chọn văn bản và WebView phát video",
+          "changelog": "• Sửa lỗi giao diện khi xoay màn hình ngang, vùng khuyết camera và mở bàn phím\n• Sửa bóng xám trên thanh điều hướng bên, căn chỉnh Bottom Sheet và nút quay lại Cài đặt\n• Cân đối chiều cao hộp thoại Chọn trang, thẻ Khung giờ chuông và lề chia đôi màn hình",
           "abi_variants": {
             "arm64-v8a": {
               "download_url": "https://drive.usercontent.google.com/download?id=1HktrfU3kywwDIsRIKnsN3RG7afV8EA5_&export=download&confirm=t",
               "file_size": "36.6 MB",
-              "sha256": "e806899f06d5fab0c6d7f19b9752ca01a8d1383ee899a1387e18c54028243be3"
+              "sha256": "37d45c574c73aaae56cccb865b12e19f59c6e24a3a71f5436cb2b1f81cb2dba0"
             },
             "armeabi-v7a": {
               "download_url": "https://drive.usercontent.google.com/download?id=1R7S4pp-gG_4gtOFUWwaNx5TCqS8vkz3W&export=download&confirm=t",
               "file_size": "32.7 MB",
-              "sha256": "67a4dcc9ccf7f26c852c717e7aa2b7547f74ffb03eecd4ccb8f14ee66ea0be8c"
+              "sha256": "921992a8ec81dca87febc80f0bfb925e5cf34d7ec068f9439d4a24c2685c4ad4"
             },
             "x86_64": {
               "download_url": "https://drive.usercontent.google.com/download?id=1a-DzmNRxu31qrpySxVDsoltyCdStC9zy&export=download&confirm=t",
               "file_size": "38.2 MB",
-              "sha256": "f15c0d9316ae8d3d05b1114ead8443abf336bfaafb27754ef649931758bba33f"
+              "sha256": "c3b1cb8c5f2ff2b36252fbe7b41a47a5a4f28c0aee858a9df5628d60884419ba"
             }
           },
-          "sha256": "e806899f06d5fab0c6d7f19b9752ca01a8d1383ee899a1387e18c54028243be3"
+          "sha256": "37d45c574c73aaae56cccb865b12e19f59c6e24a3a71f5436cb2b1f81cb2dba0"
         }
       }
     },
