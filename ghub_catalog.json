@@ -85,8 +85,8 @@
       "platforms": {
         "android": {
           "package_name": "org.daiphap.cultivation_tools",
-          "version": "1.0.20",
-          "version_code": 48,
+          "version": "1.0.21",
+          "version_code": 49,
           "download_url": "https://drive.usercontent.google.com/download?id=1HktrfU3kywwDIsRIKnsN3RG7afV8EA5_&export=download&confirm=t",
           "file_size": "36.6 MB",
           "changelog": "• Sửa lỗi giao diện khi xoay màn hình ngang, vùng khuyết camera và mở bàn phím\n• Sửa bóng xám trên thanh điều hướng bên, căn chỉnh Bottom Sheet và nút quay lại Cài đặt\n• Cân đối chiều cao hộp thoại Chọn trang, thẻ Khung giờ chuông và lề chia đôi màn hình",
@@ -94,20 +94,20 @@
             "arm64-v8a": {
               "download_url": "https://drive.usercontent.google.com/download?id=1HktrfU3kywwDIsRIKnsN3RG7afV8EA5_&export=download&confirm=t",
               "file_size": "36.6 MB",
-              "sha256": "37d45c574c73aaae56cccb865b12e19f59c6e24a3a71f5436cb2b1f81cb2dba0"
+              "sha256": "1b26ef64f87cd610395163cb000c19177044bfa96e2f23671c8988370024a306"
             },
             "armeabi-v7a": {
               "download_url": "https://drive.usercontent.google.com/download?id=1R7S4pp-gG_4gtOFUWwaNx5TCqS8vkz3W&export=download&confirm=t",
               "file_size": "32.7 MB",
-              "sha256": "921992a8ec81dca87febc80f0bfb925e5cf34d7ec068f9439d4a24c2685c4ad4"
+              "sha256": "c6cf8f991a05feb7dd599fdbb964edd3135477ae4ccd521e2f5b37f799478c29"
             },
             "x86_64": {
               "download_url": "https://drive.usercontent.google.com/download?id=1a-DzmNRxu31qrpySxVDsoltyCdStC9zy&export=download&confirm=t",
               "file_size": "38.2 MB",
-              "sha256": "c3b1cb8c5f2ff2b36252fbe7b41a47a5a4f28c0aee858a9df5628d60884419ba"
+              "sha256": "2669e40bb6c7dc0a4fed1ed82deabfeb16234117e7b4793d6df04e561b0a23df"
             }
           },
-          "sha256": "37d45c574c73aaae56cccb865b12e19f59c6e24a3a71f5436cb2b1f81cb2dba0"
+          "sha256": "1b26ef64f87cd610395163cb000c19177044bfa96e2f23671c8988370024a306"
         }
       }
     },
