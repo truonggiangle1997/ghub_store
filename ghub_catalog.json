@@ -85,8 +85,8 @@
       "platforms": {
         "android": {
           "package_name": "org.daiphap.cultivation_tools",
-          "version": "1.0.18",
-          "version_code": 46,
+          "version": "1.0.19",
+          "version_code": 47,
           "download_url": "https://drive.usercontent.google.com/download?id=1HktrfU3kywwDIsRIKnsN3RG7afV8EA5_&export=download&confirm=t",
           "file_size": "36.6 MB",
           "changelog": "• Sửa lỗi mở đọc web bị màn hình trắng trên Android\n• Tối ưu hiển thị thanh công cụ chọn văn bản và WebView phát video",
@@ -94,20 +94,20 @@
             "arm64-v8a": {
               "download_url": "https://drive.usercontent.google.com/download?id=1HktrfU3kywwDIsRIKnsN3RG7afV8EA5_&export=download&confirm=t",
               "file_size": "36.6 MB",
-              "sha256": "0427394e5cd1c818733a6bf5e8f3c23445553b80c06762b85adb3d0da4836171"
+              "sha256": "e806899f06d5fab0c6d7f19b9752ca01a8d1383ee899a1387e18c54028243be3"
             },
             "armeabi-v7a": {
               "download_url": "https://drive.usercontent.google.com/download?id=1R7S4pp-gG_4gtOFUWwaNx5TCqS8vkz3W&export=download&confirm=t",
               "file_size": "32.7 MB",
-              "sha256": "d6738721e17aa8cf21434c2f7d33469fffa877a909388a754c7c98dc48bb70fc"
+              "sha256": "67a4dcc9ccf7f26c852c717e7aa2b7547f74ffb03eecd4ccb8f14ee66ea0be8c"
             },
             "x86_64": {
               "download_url": "https://drive.usercontent.google.com/download?id=1a-DzmNRxu31qrpySxVDsoltyCdStC9zy&export=download&confirm=t",
-              "file_size": "38.1 MB",
-              "sha256": "9afef60e1acee6ad536665d14091cf39a9b96a3ad70ef8ff3aea353ed351df73"
+              "file_size": "38.2 MB",
+              "sha256": "f15c0d9316ae8d3d05b1114ead8443abf336bfaafb27754ef649931758bba33f"
             }
           },
-          "sha256": "0427394e5cd1c818733a6bf5e8f3c23445553b80c06762b85adb3d0da4836171"
+          "sha256": "e806899f06d5fab0c6d7f19b9752ca01a8d1383ee899a1387e18c54028243be3"
         }
       }
     },
