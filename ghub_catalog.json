@@ -34,8 +34,8 @@
       "platforms": {
         "android": {
           "package_name": "com.tianyin.tianyin",
-          "version": "1.0.11",
-          "version_code": 39,
+          "version": "1.0.12",
+          "version_code": 40,
           "download_url": "https://drive.usercontent.google.com/download?id=11T4vEQz5LHfnZZPTWCQHPJkqcvAcj5-J&export=download&confirm=t",
           "file_size": "23.9 MB",
           "changelog": "• Tối ưu hiệu năng âm thanh nền\n• Cập nhật danh sách bài hát mới",
@@ -43,31 +43,31 @@
             "arm64-v8a": {
               "download_url": "https://drive.usercontent.google.com/download?id=11T4vEQz5LHfnZZPTWCQHPJkqcvAcj5-J&export=download&confirm=t",
               "file_size": "23.9 MB",
-              "sha256": "08a878e386daf5f7a6017a0a268ca89575bc8b60ed45a5654b40066919ea6c23"
+              "sha256": "06f9118fedd161b8aa49e800df522fc1e2a503afe6cf26806287e522473923a0"
             },
             "armeabi-v7a": {
               "download_url": "https://drive.usercontent.google.com/download?id=1ZFykTL889OdURMmtSF40e_F7uZRCOh3m&export=download&confirm=t",
               "file_size": "22.4 MB",
-              "sha256": "104adb20fff8efc818f29ff967b34c3ca65b68c559783977c19e48b84f61ef25"
+              "sha256": "b1013d92edec51c31d428dff5577a55b4e05bfc18d3a54b6f87fbdc2855423a7"
             },
             "x86_64": {
               "download_url": "https://drive.usercontent.google.com/download?id=1VTmQg618RM1rSdWPJLctUg0EDRsZuPLn&export=download&confirm=t",
               "file_size": "25.2 MB",
-              "sha256": "959a0e69bdb90ce583314937b1ef5d5aa61a3b300ba16a1ebcb624d580fa9eac"
+              "sha256": "902e16651761a88d9dc3026a71ac577b34798a9287b09c326e45d2502edbd65f"
             }
           },
-          "sha256": "08a878e386daf5f7a6017a0a268ca89575bc8b60ed45a5654b40066919ea6c23"
+          "sha256": "06f9118fedd161b8aa49e800df522fc1e2a503afe6cf26806287e522473923a0"
         },
         "windows": {
           "app_id": "am_nhac_dai_phap",
           "exe_name": "tianyin.exe",
-          "version": "1.0.11",
-          "version_code": 39,
+          "version": "1.0.12",
+          "version_code": 40,
           "download_url": "https://drive.usercontent.google.com/download?id=1J_RZeBaayfbsv6C8I_md6dOkOuypwaiL&export=download&confirm=t",
           "installer_type": "exe",
           "file_size": "17.4 MB",
           "changelog": "• Tối ưu hiệu năng âm thanh nền\n• Cập nhật danh sách bài hát mới",
-          "sha256": "8aafe0c7cafe901bfa38410878592c1006a05e9f2ba41d79d8dba321b4838a82"
+          "sha256": "20c578cc6438d48037d4a46c06e2b5ab779effd3c947a23a66cc3d1b54c3136f"
         },
         "ios": {
           "version": "1.0.0-beta.4",
