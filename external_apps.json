@@ -1,0 +1,10 @@
+{
+  "apps": [
+    {
+      "id": "hau_sticky_notes",
+      "repo": "harrung3-sys/HAU-Sticky-Notes",
+      "platform": "windows",
+      "exe_name": "hau_sticky_notes.exe"
+    }
+  ]
+}

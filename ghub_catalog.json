@@ -131,6 +131,27 @@
           "sha256": "bbb866acbd0b89b00ad9c23a3fca94bbffc10af655009f87405a21233f4ac280"
         }
       }
+    },
+    {
+      "id": "hau_sticky_notes",
+      "name": "HAU Sticky Notes",
+      "icon_url": "https://raw.githubusercontent.com/truonggiangle1997/ghub_store/main/assets/icons/hau_sticky_notes.png",
+      "description": "Ghi chú dán màn hình 3D siêu nhẹ bằng Rust + WebView2, hỗ trợ đồng bộ trực tiếp với điện thoại qua mạng LAN.",
+      "category": "Tiện ích",
+      "is_beta": false,
+      "platforms": {
+        "windows": {
+          "app_id": "hau_sticky_notes",
+          "exe_name": "hau_sticky_notes.exe",
+          "version": "1.0.0",
+          "version_code": 1,
+          "download_url": "https://github.com/harrung3-sys/HAU-Sticky-Notes/releases/download/v1.0.0/hau_sticky_notes-windows-setup.exe",
+          "installer_type": "exe",
+          "file_size": "3.3 MB",
+          "changelog": "• Ra mắt HAU Sticky Notes trên GHub",
+          "sha256": "a7c1b6019d0716a337f8e5d175e6378df75df8feafcb6d3bcfb7038e8ee56f9a"
+        }
+      }
     }
   ]
 }
