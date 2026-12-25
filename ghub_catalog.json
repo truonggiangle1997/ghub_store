@@ -152,6 +152,27 @@
           "sha256": "a7c1b6019d0716a337f8e5d175e6378df75df8feafcb6d3bcfb7038e8ee56f9a"
         }
       }
+    },
+    {
+      "id": "files",
+      "name": "Files",
+      "icon_url": "https://raw.githubusercontent.com/truonggiangle1997/ghub_store/main/assets/icons/files.png",
+      "description": "Trình quản lý tệp nhanh cho Windows: hai khung, xem trước, mở tệp nén, đổi tên hàng loạt.",
+      "category": "Tiện ích",
+      "is_beta": false,
+      "platforms": {
+        "windows": {
+          "app_id": "files",
+          "exe_name": "file-explorer.exe",
+          "version": "0.1.0",
+          "version_code": 100,
+          "download_url": "https://github.com/truonggiangle1997/ghub_store/releases/download/files-v0.1.0/files-windows-setup.exe",
+          "installer_type": "exe",
+          "file_size": "8.6 MB",
+          "changelog": "• Bản phát hành đầu tiên: bộ cài Windows và tự cập nhật trong app",
+          "sha256": "fe10f00fe8cb8f7269f59c0c61dbc0f00f7ec485491a9c33897bd379d1a1af0a"
+        }
+      }
     }
   ]
 }
