@@ -1,25 +1,25 @@
 {
   "hub": {
-    "version": "1.0.12",
-    "version_code": 31,
+    "version": "1.0.13",
+    "version_code": 32,
     "is_beta": false,
-    "changelog": "- Sửa lỗi bị Google Play Protect chặn khi cài đặt (đổi mã gói sang vn.truonggiang.ghub, ký bằng khóa mới)\n- Cài đặt APK qua trình cài đặt hệ thống, gỡ quyền QUERY_ALL_PACKAGES",
+    "changelog": "- Gia cố luồng cài đặt, tự cập nhật Windows/Android và kiểm tra toàn vẹn SHA-256 trên isolate riêng\n- Xác thực kết nối trước khi lưu URL Catalog tùy chỉnh và khôi phục URL đã lưu khi hủy hộp thoại\n- Tối ưu tiến trình cập nhật, dọn tệp APK và tệp tạm mồ côi khi hủy cài đặt\n- Gia cố dịch vụ tải nền, thông báo và kiểm tra cập nhật định kỳ trên Android\n- Đồng bộ danh mục mặc định mới nhất (hỗ trợ HAU Sticky Notes) và xử lý chính xác mã lỗi UAC trên Windows",
     "force_update": false,
     "platforms": {
       "android": {
-        "download_url": "https://github.com/truonggiangle1997/ghub_store/releases/download/ghub-v1.0.12/ghub.apk",
-        "file_size": "58.4 MB",
-        "version": "1.0.12",
-        "version_code": 31,
-        "sha256": "f46e024c7ddd2438d73797a4de53881f1ba8c7a34862fa5f31eef1e5232ed18b"
+        "download_url": "https://github.com/truonggiangle1997/ghub_store/releases/download/ghub-v1.0.13/ghub.apk",
+        "file_size": "58.5 MB",
+        "version": "1.0.13",
+        "version_code": 32,
+        "sha256": "3f2b8ee04781d35abac465ff6466b262ed99281beb43cdc1f692b25380c61d3d"
       },
       "windows": {
-        "download_url": "https://github.com/truonggiangle1997/ghub_store/releases/download/ghub-v1.0.12/ghub-windows-setup.exe",
+        "download_url": "https://github.com/truonggiangle1997/ghub_store/releases/download/ghub-v1.0.13/ghub-windows-setup.exe",
         "file_size": "10.7 MB",
-        "version": "1.0.12",
-        "version_code": 31,
+        "version": "1.0.13",
+        "version_code": 32,
         "installer_type": "exe",
-        "sha256": "de457088bc3582dc7e49e32fbe96c1a6629264282249f0ae95d13761702f9bce"
+        "sha256": "5f2032f2aaf55c04d2d28e6e76b1c60d2638e22c4ed2105dd95c8ba6fe4153cc"
       }
     }
   },
