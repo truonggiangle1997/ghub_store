@@ -14,7 +14,7 @@ Kho lưu trữ phân phối và cập nhật ứng dụng tự động dành cho
 | **Dafa tools** | Android | `v1.0.21` | [![Stable](https://img.shields.io/badge/Trạng_thái-Stable-10b981?style=flat-square)](#) | Tải qua GHub |
 | **Tiện ích trình chiếu** | Windows | `v1.0.10` | [![Stable](https://img.shields.io/badge/Trạng_thái-Stable-10b981?style=flat-square)](#) | Tải qua GHub |
 | **HAU Sticky Notes** | Windows | `v1.0.0` | [![Stable](https://img.shields.io/badge/Trạng_thái-Stable-10b981?style=flat-square)](#) | Tải qua GHub |
-| **Files** | Windows | `v0.1.4` | [![Stable](https://img.shields.io/badge/Trạng_thái-Stable-10b981?style=flat-square)](#) | Tải qua GHub |
+| **Files** | Windows | `v0.1.5` | [![Stable](https://img.shields.io/badge/Trạng_thái-Stable-10b981?style=flat-square)](#) | Tải qua GHub |
 
 ## Metadata API
 Endpoint lấy danh mục ứng dụng trực tiếp cho GHub:
