@@ -164,13 +164,13 @@
         "windows": {
           "app_id": "files",
           "exe_name": "file-explorer.exe",
-          "version": "0.1.2",
-          "version_code": 102,
-          "download_url": "https://github.com/truonggiangle1997/ghub_store/releases/download/files-v0.1.2/files-windows-setup.exe",
+          "version": "0.1.3",
+          "version_code": 103,
+          "download_url": "https://github.com/truonggiangle1997/ghub_store/releases/download/files-v0.1.3/files-windows-setup.exe",
           "installer_type": "exe",
-          "file_size": "8.7 MB",
-          "changelog": "• Cập nhật Files 0.1.2",
-          "sha256": "7d2563a0efa2605661622a16efcd633f2b527fde8fd0f507a1a19aa5146ad04b"
+          "file_size": "9.0 MB",
+          "changelog": "• Update Files 0.1.3",
+          "sha256": "b48580bb3d41321ec8adac94a065f3f29d6cf124b50d6b451a33ffbe6b830e1f"
         }
       }
     }
