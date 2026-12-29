@@ -164,13 +164,13 @@
         "windows": {
           "app_id": "files",
           "exe_name": "file-explorer.exe",
-          "version": "0.1.18",
-          "version_code": 118,
-          "download_url": "https://github.com/truonggiangle1997/ghub_store/releases/download/files-v0.1.18/files-windows-setup.exe",
+          "version": "0.1.19",
+          "version_code": 119,
+          "download_url": "https://github.com/truonggiangle1997/ghub_store/releases/download/files-v0.1.19/files-windows-setup.exe",
           "installer_type": "exe",
           "file_size": "10.2 MB",
-          "changelog": "• Update Files 0.1.18",
-          "sha256": "502f7d4de274d7f5614d366fdeb37d4754a5fb5d45a3969aad2c875688ca4123"
+          "changelog": "• Update Files 0.1.19",
+          "sha256": "b8b1051c5f94c91239b96d9030bf2a6c3c77ace994d2880c18898fccb8ba6c91"
         }
       }
     }
