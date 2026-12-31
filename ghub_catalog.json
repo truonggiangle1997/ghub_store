@@ -173,6 +173,27 @@
           "sha256": "fcb116136a865296a9f5841332e7bc82ac7e7869f500fb18b3b2701f9882cd42"
         }
       }
+    },
+    {
+      "id": "gkey",
+      "platforms": {
+        "windows": {
+          "app_id": "gkey",
+          "exe_name": "gkey.exe",
+          "version": "1.0.5",
+          "version_code": 11,
+          "download_url": "https://github.com/truonggiangle1997/ghub_store/releases/download/gkey-v1.0.5/gkey-windows-setup.exe",
+          "installer_type": "exe",
+          "file_size": "5.0 MB",
+          "changelog": "• Tự kiểm tra phiên bản mới trên GHub. Bấm Cập nhật để tải, cài và mở lại GKey.\n• Gõ bằng giọng nói ngoại tuyến với tiếng Việt và tiếng Anh, hiện chữ khi nói.\n• Giao diện gọn hơn, hỗ trợ màn hình có tỷ lệ hiển thị khác nhau và thông báo chuyển VI/EN.",
+          "sha256": "5f45d471439e1f678251821e7a6ce70e4b0ed07c80f2d853031a7a43eb8132b8"
+        }
+      },
+      "name": "GKey",
+      "icon_url": "https://raw.githubusercontent.com/truonggiangle1997/ghub_store/main/assets/icons/gkey.png",
+      "description": "Bộ gõ tiếng Việt cho Windows, hỗ trợ Telex, VNI, dịch tại chỗ và gõ bằng giọng nói ngoại tuyến bằng tiếng Việt và tiếng Anh.",
+      "category": "Tiện ích",
+      "is_beta": false
     }
   ]
 }
