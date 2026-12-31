@@ -180,13 +180,13 @@
         "windows": {
           "app_id": "gkey",
           "exe_name": "gkey.exe",
-          "version": "1.0.7",
-          "version_code": 13,
-          "download_url": "https://github.com/truonggiangle1997/ghub_store/releases/download/gkey-v1.0.7/gkey-windows-setup.exe",
+          "version": "1.0.8",
+          "version_code": 14,
+          "download_url": "https://github.com/truonggiangle1997/ghub_store/releases/download/gkey-v1.0.8/gkey-windows-setup.exe",
           "installer_type": "exe",
           "file_size": "6.5 MB",
-          "changelog": "• Cập nhật GKey 1.0.7",
-          "sha256": "17c68c6d00a8349f924a5537edb5d38905e36a422607617390d0160266cec963"
+          "changelog": "• Cập nhật GKey 1.0.8",
+          "sha256": "9ce1d15f31c7b91cd790195323f0fd5fd67795dab09bef51827ab1e56be3485e"
         }
       },
       "name": "GKey",
